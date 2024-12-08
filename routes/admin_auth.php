@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\Auth\AuthenticatedSessionController;
 
 use App\Http\Controllers\Admin\CacheController;
 use App\Http\Controllers\Admin\ContactController;
+use App\Http\Controllers\Admin\GeneralSettingController;
 use App\Http\Controllers\Admin\PartnerController;
 use App\Http\Controllers\Admin\SliderController;
 use Illuminate\Support\Facades\Route;
@@ -25,6 +26,9 @@ Route::prefix('admin')->name('admin.')->group(function (){
 
         Route::resource('slider', SliderController::class)->except(['create','show']);
         Route::resource('contact', ContactController::class)->except(['create','store','show','update']);
+
+        Route::get('/general-setting',[GeneralSettingController::class,'index'])->name('general.setting');
+        Route::put('/general-setting/store/{id}',[GeneralSettingController::class,'update'])->name('general.setting.update');
 
         Route::get('/cache-clear', [CacheController::class,'clear'])->name('cache.clear');
 

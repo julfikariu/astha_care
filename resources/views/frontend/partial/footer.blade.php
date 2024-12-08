@@ -1,3 +1,3 @@
 <footer>
-    <p>&copy; {{ date('Y') }} Ashthan Nursing Home Care. All rights reserved.</p>
+    <p>&copy; {{ date('Y') }} Astha Nursing Home Care. All rights reserved.</p>
 </footer>

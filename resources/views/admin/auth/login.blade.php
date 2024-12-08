@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link rel="icon" type="image/png" href="{{ asset('/')}}logo.png" sizes="32x32" />
 
-<title>Ashthan Nursing Home Care | Login </title>
+<title>Astha Nursing Home Care | Login </title>
 <head>
 
     <!-- Custom fonts for this template-->
@@ -21,13 +21,7 @@
     <link href="{{ asset('/')}}admin/css/custom.css" rel="stylesheet"/>
     <style>
         .login_area {
-            background:
-                linear-gradient(
-                    rgba(0, 0, 0, 0.5),
-                    rgba(0, 0, 0, 0.5)
-                ),
-                url('{{ asset('/')}}admin/img/loginbg1.jpg');
-            background-size:cover;
+            background:#ffffff;
         }
     </style>
 </head>
@@ -51,7 +45,7 @@
                                     <div class="text-center">
 
                                         <img src="{{ asset('/') }}logo.png" class="mb-2" style="width:100px; height:100px;" alt="">
-                                        <h1 class="h4 text-gray-900 mb-1">Welcome to Ashthan Nursing Home Care </h1>
+                                        <h1 class="h4 text-gray-900 mb-1">Welcome to Astha Nursing Home Care </h1>
                                     </div>
                                     <form class="user" method="POST" action="{{ route('admin.post.login') }}">
                                         @csrf

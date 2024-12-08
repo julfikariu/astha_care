@@ -3,13 +3,13 @@
 @section('content')
 
     <section id="home" class="hero">
-        <h2>Welcome to Ashthan Nursing Home Care</h2>
+        <h2>Welcome to Astha Nursing Home Care</h2>
         <p>Providing compassionate and professional care for your loved ones</p>
     </section>
 
     <section id="about" class="about">
         <h2>About Us</h2>
-        <p>At Ashthan Nursing Home Care, we provide high-quality care in a warm and safe environment. Our dedicated staff is committed to enhancing the well-being and quality of life for elderly individuals who need assistance with daily living activities.</p>
+        <p>At Astha Nursing Home Care, we provide high-quality care in a warm and safe environment. Our dedicated staff is committed to enhancing the well-being and quality of life for elderly individuals who need assistance with daily living activities.</p>
     </section>
 
     <section id="services" class="services">
@@ -40,15 +40,15 @@
         @endif
         <form action="{{ route('contact.store') }}" method="post">
             @csrf
-            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="text" name="name" placeholder="Your Name" value="{{ old('name') }}" required>
             @error('name')
             <div class="invalid_feedback">{{ $message }}</div>
             @enderror
-            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="email" name="email" placeholder="Your Email" value="{{ old('email') }}" required>
             @error('email')
             <div class="invalid_feedback">{{ $message }}</div>
             @enderror
-            <textarea class="input_message" name="message" placeholder="Your Message" ></textarea>
+            <textarea class="input_message" name="message" placeholder="Your Message" >{{ old('message') }}</textarea>
             @error('message')
             <div class="invalid_feedback">{{ $message }}</div>
             @enderror

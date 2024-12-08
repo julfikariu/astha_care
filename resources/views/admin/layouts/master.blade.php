@@ -32,7 +32,7 @@
         <footer class="sticky-footer bg-white py-3">
             <div class="container my-auto">
                 <div class="copyright text-center my-auto">
-                    <span>&copy; Ashthan Nursing Home Careonezerobd.com </span>
+                    <span>&copy; asthanursinghomecare.com </span>
                 </div>
             </div>
         </footer>

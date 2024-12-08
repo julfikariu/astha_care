@@ -1,6 +1,6 @@
 <header>
     <div class="logo">
-        <h1>Ashthan Nursing Home Care</h1>
+        <h1>Astha Nursing Home Care</h1>
     </div>
     <nav>
         <ul>

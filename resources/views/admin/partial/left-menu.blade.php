@@ -9,9 +9,12 @@
     >
         <div class="sidebar-brand-icon ">
            {{-- <i class="fas fa-layer-group"></i> --}}
-           <img class="img-fluid img-profile rounded-circle" style="height:50px; width: 50px" src="{{asset('/')}}logo.png"/>
+            @php
+                $logo = \App\Models\Setting::first()->logo ?? '';
+            @endphp
+           <img class="img-fluid img-profile rounded-circle" style="height:50px; width: 50px" src="{{asset('/'.$logo)}}"/>
         </div>
-        <div class="sidebar-brand-text ml-2">Ashthan Nursing Home Care</div>
+        <div class="sidebar-brand-text ml-2">Astha Nursing Home Care</div>
     </a>
     <!-- Divider -->
     <hr class="sidebar-divider my-0"/>
@@ -44,8 +47,8 @@
         </a>
         <div id="collapseTwo" class="collapse {{ request()->is(['ambulance*','child-welfare*','pharmacy*','bitten-by-snake'])?'show':'' }}" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
             <div class="bg-white py-2 collapse-inner rounded">
-                <a class="collapse-item {{ request()->is(['child-welfare*'])?'active':'' }}" href="">General Settings</a>
-                <a class="collapse-item {{ request()->is(['pharmacy*'])?'active':'' }}" href="">About Page</a>
+                <a class="collapse-item {{ request()->is(['child-welfare*'])?'active':'' }}" href="{{ route('admin.general.setting') }}">General Settings</a>
+{{--                <a class="collapse-item {{ request()->is(['pharmacy*'])?'active':'' }}" href="">About Page</a>--}}
             </div>
         </div>
     </li>
