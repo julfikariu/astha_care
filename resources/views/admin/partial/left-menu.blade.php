@@ -33,6 +33,13 @@
         </a>
     </li>--}}
 
+    <li class="nav-item {{ request()->is('photos*')?'active':'' }}">
+        <a class="nav-link" href="{{ route('admin.photo.index') }}">
+            <i class="fas fa-2x fa-fw fa-female"></i>
+            <span>Manage Photos</span>
+        </a>
+    </li>
+
     <li class="nav-item ">
         <a class="nav-link" href="{{ route('admin.contact.index') }}">
             <i class="fas fa-fw fa-tachometer-alt"></i>
