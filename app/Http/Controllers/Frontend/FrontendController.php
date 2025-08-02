@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Frontend;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Frontend\ContactStoreRequest;
 use App\Models\Contact;
+use App\Models\Photo;
 use App\Models\Slider;
 use Illuminate\Support\Arr;
 
@@ -12,7 +13,8 @@ class FrontendController extends Controller
 {
 
     public function index(){
-        return view('frontend.home');
+        $photos = Photo::orderBy("created_at","desc")->get();
+        return view('frontend.home',compact('photos'));
     }
 
     public function contact(){
